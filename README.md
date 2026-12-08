@@ -1,2 +1,2 @@
-# asset-facility-east-1
+# asset
 Asset Facility East 1
